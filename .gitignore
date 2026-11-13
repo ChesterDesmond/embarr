@@ -6,3 +6,5 @@ build/
 dist/
 dist-test.log
 .DS_Store
+windows/**/bin/
+windows/**/obj/
